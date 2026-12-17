@@ -24,3 +24,5 @@ processes `/input/*.in` into `/output/<id>.out`.
 
 Input format per puzzle: `N K`, then `N` rows of givens (`0` = empty),
 then `K` lines `r1 c1 r2 c2` meaning `grid[r1][c1] < grid[r2][c2]`.
+[![rank](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/yuniasandria/futoshiki-b890/rank.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
+[![reward](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/yuniasandria/futoshiki-b890/reward.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
